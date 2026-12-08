@@ -19,12 +19,16 @@ body {
   color: $gray;
 }
 
-.has-large-font-size {
+.has-large-font-size,
+.has-x-large-font-size {
   color: $blue-dk;
   font-family: $serif;
   line-height: 1.2em;
   margin-top: 1.5em;
   margin-bottom: 1.5em;
+  &:first-child {
+    margin-top: 0;
+  }
 }
 
 textarea {
@@ -181,18 +185,6 @@ body.single article .map img {
   }
 }
 
-// Social Share buttons
-.addthis_inline_share_toolbox {
-  align-items: center;
-  justify-content: flex-end;
-  margin-top: $padding*3;
-  padding-right: 0;
-  text-align: right;
-
-  .label-alt {
-    margin-right: $padding;
-  }
-}
 
 // Citation block
 
